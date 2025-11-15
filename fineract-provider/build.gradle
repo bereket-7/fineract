@@ -143,9 +143,9 @@ if (!(project.hasProperty('env') && project.getProperty('env') == 'dev')) {
 import groovy.sql.Sql
 
 project.ext.mysqlUser='root'
-project.ext.mysqlPassword='mysql'
+project.ext.mysqlPassword='8915code'
 project.ext.pgUser='root'
-project.ext.pgPassword='postgres'
+project.ext.pgPassword='8915code'
 
 configurations {
     driver
